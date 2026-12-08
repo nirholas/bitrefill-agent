@@ -28,6 +28,7 @@
   },
   "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
+    "bun": "^1.4.5",
     "prettier": "^3.0.0",
     "typescript": "^5.0.0"
   }
