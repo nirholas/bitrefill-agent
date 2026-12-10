@@ -1,7 +1,7 @@
 {
   "name": "bitrefill-agent",
   "version": "1.0.0",
-  "description": "Bitrefill Shopping Assistant agent for SperaxOS / defi-agents",
+  "description": "Bitrefill Shopping Assistant agent for SperaxOS and a Claude Code skill: buy gift cards, eSIMs and phone top-ups with crypto through the Bitrefill API",
   "main": "src/bitrefill-shopping-assistant.json",
   "scripts": {
     "build": "bun scripts/build.ts",
@@ -12,10 +12,13 @@
     "bitrefill",
     "gift-cards",
     "esims",
-    "top-ups",
-    "crypto",
+    "phone-top-up",
+    "crypto-payments",
+    "crypto-shopping",
     "ai-agent",
-    "sperax"
+    "sperax",
+    "claude-code-plugin",
+    "typescript"
   ],
   "author": "nirholas",
   "repository": {
