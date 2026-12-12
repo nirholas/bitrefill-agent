@@ -1,0 +1,31 @@
+# bitrefill-agent
+
+> A SperaxOS agent definition and Claude Code plugin skill that guides buying gift cards, eSIMs and phone top-ups with crypto or account balance through the Bitrefill API.
+
+bitrefill-agent is a JSON agent definition, not executable code. It teaches the Bitrefill purchase flow: search, denominations, invoice, payment and redemption code. It does not call the Bitrefill API itself; the API calls come from the `sperax-bitrefill` plugin in nirholas/bitrefill-plugin. The Claude Code skill waits for an explicit yes before creating or paying an invoice. All rights reserved.
+
+## For AI agents
+
+- Claude Code plugin (adds the `bitrefill-shopping` skill):
+  /plugin marketplace add nirholas/bitrefill-agent
+  /plugin install bitrefill-shopping-assistant@bitrefill-agent
+- SperaxOS agent: copy `src/bitrefill-shopping-assistant.json` and `locales/bitrefill-shopping-assistant.en-US.json` into nirholas/defi-agents following its contribution guide
+
+## Docs
+
+- [README](https://github.com/nirholas/bitrefill-agent/blob/HEAD/README.md): install, coverage and FAQ
+- [Install](https://github.com/nirholas/bitrefill-agent/blob/HEAD/README.md#install)
+- [What the agent covers](https://github.com/nirholas/bitrefill-agent/blob/HEAD/README.md#what-the-agent-covers)
+- [Repository contents](https://github.com/nirholas/bitrefill-agent/blob/HEAD/README.md#repository-contents)
+- [FAQ](https://github.com/nirholas/bitrefill-agent/blob/HEAD/README.md#faq)
+- [Skill](https://github.com/nirholas/bitrefill-agent/blob/HEAD/plugins/bitrefill-shopping-assistant/skills/bitrefill-shopping/SKILL.md): the `bitrefill-shopping` Claude Code skill
+- [AGENTS.md](https://github.com/nirholas/bitrefill-agent/blob/HEAD/AGENTS.md): guidance for coding agents (layout, `bun test`, `bun run build`)
+
+## Project
+
+- [Source](https://github.com/nirholas/bitrefill-agent)
+- [Issues](https://github.com/nirholas/bitrefill-agent/issues)
+- [Discussions](https://github.com/nirholas/bitrefill-agent/discussions)
+- [bitrefill-plugin](https://github.com/nirholas/bitrefill-plugin): the `sperax-bitrefill` plugin that makes the API calls
+- [defi-agents](https://github.com/nirholas/defi-agents): the SperaxOS agent index this definition is meant for
+- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)
